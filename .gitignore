@@ -1,0 +1,14 @@
+# macOS
+__MACOSX/
+.DS_Store
+**/.DS_Store
+
+# Windows
+Thumbs.db
+ehthumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
